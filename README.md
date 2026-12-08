@@ -51,6 +51,7 @@ AI 正在重塑软件开发的整个生命周期。本项目由 [@laurentshowtim
 - [**LangGraph**](https://github.com/langchain-ai/langgraph) - 构建具有循环、分支与状态管理的多智能体系统。
 - [**AutoGPT / Forge**](https://github.com/Significant-Gravitas/AutoGPT) - 经典自主智能体架构探索。
 - [**CrewAI**](https://github.com/joaomdmoura/crewAI) - 角色驱动的多 Agent 协同编排框架。
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT 开源托管 MCP 服务器（无密钥文档 `https://imbawallet.com/mcp/docs` + Ed25519 预付消费 `https://imbawallet.com/mcp/spend`）与 OpenAPI 3.0.3，支持虚拟 Visa/Mastercard 卡、150+ 国家 eSIM 与 20,000+ 礼品卡，零加密提现端点。
 
 ---
 
