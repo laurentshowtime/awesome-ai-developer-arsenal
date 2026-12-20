@@ -43,6 +43,7 @@ AI 正在重塑软件开发的整个生命周期。本项目由 [@laurentshowtim
 | **Claude Code** | CLI 助手 | 终端内的交互式全流程代码生成与重构 | [访问](https://anthropic.com) |
 | **v0 by Vercel** | 前端生成 | 生成现代 React / Tailwind UI 组件与完整页面 | [访问](https://v0.dev) |
 | **Continue** | 开源插件 | 支持连接本地大模型（Ollama/vLLM）的代码副驾驶 | [访问](https://github.com/continuedev/continue) |
+| ReMynd | Productivity | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | [remyndai.com](https://remyndai.com) |
 
 ---
 
